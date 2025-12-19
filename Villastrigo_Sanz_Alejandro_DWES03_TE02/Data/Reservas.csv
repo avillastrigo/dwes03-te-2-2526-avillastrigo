@@ -1,0 +1,8 @@
+id;clase_id;usuario;fecha;estado
+1;2;alejandro.sanz;2025-12-16;confirmada
+2;1;carlos.gomez;2025-12-16;confirmada
+3;5;laura.martin;2025-12-17;pendiente
+4;3;david.vega;2025-12-17;confirmada
+5;2;eva.ruiz;2025-12-18;cancelada
+6;2;jon.gomez;2025-12-26;pendiente
+7;3;lucia.gutierrez;2025-12-20;confirmada
